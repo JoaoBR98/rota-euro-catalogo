@@ -1,10 +1,10 @@
 # Catálogo do Ecomm Global - Rota Euro
 
-Lista o Maestro, que é gratuito, e os módulos do Ecomm Global - Rota Euro para o Claude Code.
+Lista o Guia, que é gratuito, e os módulos do Ecomm Global - Rota Euro para o Claude Code.
 
 ```
 claude plugin marketplace add https://github.com/JoaoBR98/rota-euro-catalogo.git
-claude plugin install maestro@rota-euro
+claude plugin install guia@rota-euro
 ```
 
 Os módulos ficam em repositórios privados: só instala quem comprou e aceitou o convite no GitHub. Se um módulo aparece na lista e a instalação responde `Repository not found`, ele não faz parte da sua compra, ou o convite ainda não foi aceito.

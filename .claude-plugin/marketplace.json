@@ -3,14 +3,14 @@
   "owner": {
     "name": "Ecomm Global - Rota Euro"
   },
-  "description": "Catálogo do Ecomm Global - Rota Euro: o Maestro (gratuito) e os módulos.",
+  "description": "Catálogo do Ecomm Global - Rota Euro: o Guia (gratuito) e os módulos.",
   "plugins": [
     {
-      "name": "maestro",
-      "description": "Prepara a pasta das lojas, cria a Ficha, mostra onde cada loja está na trilha e guia o próximo passo. Gratuito.",
+      "name": "guia",
+      "description": "Prepara a pasta das lojas, cria a Ficha, mostra onde cada loja está na trilha e conduz o próximo passo. Gratuito.",
       "source": {
         "source": "url",
-        "url": "https://github.com/JoaoBR98/rota-euro-maestro.git"
+        "url": "https://github.com/JoaoBR98/rota-euro-guia.git"
       }
     },
     {
